@@ -4,6 +4,14 @@
 [![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31/ASEP9929/makefun-alarm-snooze-text-01/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31)
 [![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31/ASEP9929/makefun-alarm-snooze-text-01/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31)
 
-A deadpan one-line text from an alarm clock after the fifth snooze.
+The funniest one-line text from your alarm snooze: a tiny morning
+negotiation, settled in nine extra minutes.
 
-Run `node main.ts` to write the line to `output/entry.txt`.
+## Run
+
+```sh
+node main.ts
+```
+
+Prints exactly one line, within the 1–139 character gate. No
+dependencies.
